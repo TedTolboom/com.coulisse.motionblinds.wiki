@@ -10,4 +10,4 @@ You will also need a key. This Secret key is required to send commands to the Mo
 
 To obtain it, open the app on you phone or tablet. Select the 3 dot menu on the top right, choose settings, scroll down and pick 'About MOTION'. When the About dialog appears, quickly tap it five times in a row. You will then get a reminder screen where you can copy the secret key.
 
-A valid key must have the similar format as the following example, including the hyphens: 74ae544c-d16e-4c
+A valid key must have a similar format as the following example, including the hyphens: 74ae544c-d16e-4c
