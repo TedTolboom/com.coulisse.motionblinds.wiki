@@ -1,4 +1,4 @@
-# Welcome to the Motion Blinds Homey wiki!
+# Motion Blinds Homey App
 
 This App is created to add support for Motion Blinds by Coulisse to the Homey Home Automation system, which is created by Athom. It requires at least one wifi gateway to control the blinds. The app, and the driver in it, is based on the following API documentation: 
 
