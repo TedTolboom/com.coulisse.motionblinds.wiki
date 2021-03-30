@@ -1,4 +1,4 @@
-Welcome to the Motion Blinds Homey wiki!
+# Welcome to the Motion Blinds Homey wiki!
 
 This App for the Homey Home Automation system bij Athom is based on the following API documentation. 
 
