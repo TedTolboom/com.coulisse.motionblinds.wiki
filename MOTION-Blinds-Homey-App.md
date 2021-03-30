@@ -8,4 +8,7 @@ The only requirement for the driver is a Secret key. This Secret key is mandator
 
 To obtain the key, open the original MOTION Blinds app app on you phone or tablet. Select the 3 dot menu on the top right, choose settings, scroll down and pick 'About MOTION'. When the About dialog appears, quickly tap it five times in a row. You will then get a reminder screen where you can copy the secret key.
 
+# Disclaimer
+The code is provided as is, with no guaranties. The author does not accept any responsibilities for any damages incurred by using the app or the driver.
+
 A valid key must have a similar format as the following example, including the hyphens: 74ae544c-d16e-4c
