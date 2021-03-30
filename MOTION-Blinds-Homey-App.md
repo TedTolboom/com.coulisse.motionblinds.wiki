@@ -11,4 +11,4 @@ To obtain the key, open the original MOTION Blinds app app on you phone or table
 A valid key must have a similar format as the following example, including the hyphens: 74ae544c-d16e-4c
 
 # Disclaimer
-The code is provided as is, with no guaranties. The author does not accept any responsibilities for any damages incurred by using the app, the driver or any parts of its code. The code or required libraries may be vulnerable to known or unknown security risks, for which no liability is accepted.
+Though built with good intentions, the code is provided as is, with no guarantees. The author does not accept any responsibilities for any damages incurred by using the app, the driver or any parts of its code. The code or required libraries may be vulnerable to known or unknown security risks, for which no liability is accepted also. Use this at your own risk.
